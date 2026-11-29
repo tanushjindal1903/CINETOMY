@@ -1,7 +1,11 @@
 
 # 🎬 CINETOMY
 ### A Personalized Movie Recommendation System
+## 🌐 Live Demo
 
+🚀 **Try Cinetomy:** https://cinetomy-moives.streamlit.app/
+
+Explore personalized movie recommendations, mood-based discovery, explainable AI recommendations, and more.
 Cinetomy is a machine-learning-powered movie recommendation application designed to help users discover movies based on their mood, preferences, storytelling interests, and viewing choices.
 
 Unlike conventional recommendation systems that primarily rely on genres or popularity, Cinetomy considers narrative characteristics, emotional preferences, pacing, endings, and other movie attributes to generate personalized recommendations.
